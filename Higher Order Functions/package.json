@@ -1,0 +1,11 @@
+{
+  "name": "higher-order-functions",
+  "version": "1.0.0",
+  "description": "Higher Order Functions homework",
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0"
+  }
+}
